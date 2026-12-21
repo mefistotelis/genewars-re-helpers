@@ -1,0 +1,33 @@
+{
+  "tool_sha256": "cc678a6a4cfe05e98efc18a7b5c93f7effc217c59c09c9f7b7f1369b7e0b8789",
+  "maps": {
+    "probe.map": {
+      "accepted": 854,
+      "map_sha256": "0efde6bfd5086e4b4974a2729b4a6feb650b071b9fdc33c9ec5b9e5abff660be",
+      "asm_sha256": "ee115e5198ecb3e2fe7be843c96678f2eb614c440848ee27a74cd2bb774a3ca0",
+      "asm_bytes": 6584788,
+      "exact_definitions": 853
+    },
+    "atlas-v11-candidates.map": {
+      "accepted": 853,
+      "map_sha256": "3d74f2d5ace597bfb6163615045f06f8b13731170eef5f6651dfdc501a14ae60",
+      "asm_sha256": "70f9fd8db3cd3c7d60001f224c838df7680fbde4060d31fb83a2eb8fd37e9a8f",
+      "asm_bytes": 6584734,
+      "exact_definitions": 853
+    },
+    "atlas-v11-priority.map": {
+      "accepted": 150,
+      "map_sha256": "068d15d80fd930e0fed707929208677620109e4e9c2b195c829e739776d2232b",
+      "asm_sha256": "7f72d13242503a9c7a4e2108cab7d2ae50f1815397b7aa3a22c59680c5a944b3",
+      "asm_bytes": 6179338,
+      "exact_definitions": 150
+    },
+    "atlas-v11-watcom.map": {
+      "accepted": 854,
+      "map_sha256": "162445eec2b2625e52cf8dc2b64f0280c6fb041c949368be748e6d8f5cbda5ba",
+      "asm_sha256": "6e9ddbfd086b7aa0b182376b6bef868ccc06fdfe763cd277854fce072b4eb3ab",
+      "asm_bytes": 6523777,
+      "exact_definitions": 293
+    }
+  }
+}
