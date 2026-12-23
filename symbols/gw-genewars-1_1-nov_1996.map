@@ -45,31 +45,65 @@
  0001:0002472B       def_2473D
  0001:000248F0       W?$ct:InfoRequester$n()_
  0001:00024900       W?Create$:InfoRequester$n(pnapnapnal$InfoRequesterStyle$$)v
+ 0001:00026510       W?PerGrid$:FindHighestBuildingSite$n()v
+ 0001:00026580       W?PerGrid$:FindLowestBuildingSite$n()v
  0001:00026628       jpt_266C0
  0001:00026638       jpt_267F1
  0001:00026727       def_266C0
+ 0001:00026920       W?Reset$:BaseAwareness$n()v
+ 0001:00026CE0       W?PerGrid$:PowerScan$n()v
+ 0001:00026E00       W?PerGrid$:NearestBuildingSite$n()v
+ 0001:00026E60       W?PerGrid$:NearestPoweredBuildingSite$n()v
+ 0001:000270E0       W?PerGrid$:SatisfyBuildings$n()v
+ 0001:00027C00       W?Update$:Probe$n()uc
+ 0001:00028F70       W?UpdateSpecTypes$:Computer$n()v
  0001:00028FFC       jpt_298CA
  0001:0002A623       def_298CA
+ 0001:0002AC60       W?ShuffleCreatures$:Computer$n()v
+ 0001:0002B090       W?NewMonolith$:Computer$n(rn$Effect$$)v
  0001:0002B100       jpt_2B1F7
  0001:0002B29F       def_2B1F7
+ 0001:0002C360       W?IsAtWarWith$:Computer$n(ucuc)uc
+ 0001:0002C7A0       W?DoInitialCreatureActions$:Computer$n()v
  0001:0002C8A0       W?Update$:Computer$n()v
  0001:0002CF40       jpt_2D696
  0001:0002D63E       def_2D696
  0001:0002E0F0       jpt_2F1BF
  0001:0002EE91       def_2F1BF
  0001:0002F1D4       jpt_2F48F
+ 0001:0002F210       W?FindBestLoc$:BuildPriority$n(ucuc)$BestBuilding$$
  0001:00030CFB       def_2F48F
+ 0001:00030E70       W?AssignGuardPointToBase$:Computer$n(ucrn$XY$$ucc)c
+ 0001:00030EE0       W?UpdateAllGuardPoints$:Computer$n()v
+ 0001:00031440       W?CheckEZones$:Computer$n()v
  0001:00031680       jpt_3248D
  0001:00032148       def_3248D
  0001:00032B48       def_32DCA
  0001:00032CC4       jpt_32DCA
  0001:00032CE0       jpt_32D18
  0001:00032F0F       def_32D18
+ 0001:00032F80       W?DropTargetsOutsideRange$:GuardPoint$n()v
+ 0001:00032FF0       W?DropCloakedTargets$:GuardPoint$n()v
+ 0001:000330A0       W?ChooseTarget$:GuardPoint$n(pn$TgtType$$)l
+ 0001:00033120       W?HungryCreaturesHere$:GuardPoint$n(uc)uc
+ 0001:00033210       W?SetupPoint$:GuardPoint$n(rn$XY$$ucuccpn$GPointFlags$$)v
+ 0001:00033430       W?ShutDownPoint$:GuardPoint$n()v
  0001:00033AA4       jpt_33AE8
+ 0001:00033AC0       W?Update$:Trigger$n(uc)uc
  0001:00033C84       def_33AE8
+ 0001:00033E60       W?IsHere$:GuardPoint$n(s)uc
+ 0001:00033EA0       W?IsTarget$:GuardPoint$n(s$TgtType$$)uc
+ 0001:00033EE0       W?TargetsHere$:GuardPoint$n()uc
+ 0001:00034200       W?CenterOfBase$:Computer$n(ucuc)$XY$$
+ 0001:00034300       W?NumOfBuildings$:Computer$n(ucuc)uc
+ 0001:00034370       W?PowerOutput$:Computer$n(uc)us
  0001:000343E4       def_3443A
  0001:00034450       jpt_3443A
  0001:00034470       nullsub_12
+ 0001:00034A10       W?Scan$:PolarEverythingScan$n(uc)uc
+ 0001:00034A40       W?EZone$:GuardPoint$n()pn$EtherealZone$$
+ 0001:00034F80       W?ResearchCeiling$:ResearchGrid$n()l
+ 0001:00035090       W?CanChopTrees$:Creature$n(rn$Gene$$)uc
  0001:00035670       W?KillAllSounds$:SoundManager$n()v
  0001:000359C0       W?ChangeAmbientSample$:SoundManager$n($SampleID$$)v
  0001:00035C00       W?ProcessSounds$:SoundManager$n()v
