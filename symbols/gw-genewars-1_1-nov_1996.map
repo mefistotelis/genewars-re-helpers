@@ -283,7 +283,22 @@
  0001:000976F0       GetSoundAble_
  0001:00097700       GetMusicAble_
  0001:00097790       GetSoundDriver_
+ 0001:00097810       W?cbCDCountdown$n(ul)v
+ 0001:00097870       W?CDTrackPlaying$n()us
+ 0001:00097890       InitRedbook_
+ 0001:000978D0       PlayCDTrack_
+ 0001:000979C0       PlayCDChunk_
+ 0001:00097A20       PlayCDFromTrack_
+ 0001:00097B10       StopCD_
+ 0001:00097B60       NumCDTracks_
+ 0001:00097B80       CDTrackInfo_
+ 0001:00097BE0       CDAudioStatus_
  0001:00097C00       SetCDVolume_
+ 0001:00097C30       GetCDVolume_
+ 0001:00097C40       W?ConvertCDTime$n($CDTime$$)ul
+ 0001:00097CA0       W?ConvertDOSCDTime$n(ul)$CDTime$$
+ 0001:00097D50       IsCDPlaying_
+ 0001:00097D80       W?CDHeadPosition$n()$CDTime$$
  0001:00097DC0       FreeCD_
  0001:00097F18       LbFileSaveAt_
  0001:00098420       SetSoundMasterVolume_
@@ -540,6 +555,15 @@
  0001:000B7050       __STOSB
  0001:000B7087       __STOSD
  0001:000B7A60       FreeStreamedSound_
+ 0001:000B8A70       GetCDTrackLength_
+ 0001:000B8A80       GetCDTrackStartSector_
+ 0001:000B92B0       cd_play_
+ 0001:000B93A0       cd_stop_
+ 0001:000B9520       cd_init_
+ 0001:000B97C0       GetCDTracks_
+ 0001:000B99E0       FreeCDAudio_
+ 0001:000B9A40       SetCDAudioVolume_
+ 0001:000B9B90       GetCDAudioVolume_
  0001:000B9CFC       UnpackM1_
  0001:000BA259       toupper_
  0001:000BA267       __set_EDOM_
